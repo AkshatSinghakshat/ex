@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store</title>
+</head>
+
+<frameset rows="20%,60%,20%">
+
+    <!-- Header Frame -->
+    <frame srcdoc="
+        <html>
+        <body bgcolor='lightblue'>
+            <h1 align='center'>Online Book Store</h1>
+        </body>
+        </html>
+    ">
+
+    <!-- Middle Frames -->
+    <frameset cols="25%,75%">
+
+        <!-- Menu Frame -->
+        <frame srcdoc="
+            <html>
+            <body>
+                <h3>Menu</h3>
+                <ul>
+                    <li>Login</li>
+                    <li>Catalogue</li>
+                    <li>Register</li>
+                </ul>
+            </body>
+            </html>
+        ">
+
+        <!-- Content Frame -->
+        <frame srcdoc="
+            <html>
+            <body>
+                <h2>Welcome</h2>
+                <p>This is an Online Book Store.</p>
+
+                <h3>Login</h3>
+                Username: <input type='text'><br><br>
+                Password: <input type='password'><br><br>
+
+                <h3>Book Catalogue</h3>
+                <table border='1' cellpadding='5'>
+                    <tr>
+                        <th>Book</th>
+                        <th>Author</th>
+                        <th>Price</th>
+                    </tr>
+                    <tr>
+                        <td>HTML</td>
+                        <td>John</td>
+                        <td>350</td>
+                    </tr>
+                    <tr>
+                        <td>Java</td>
+                        <td>Mark</td>
+                        <td>450</td>
+                    </tr>
+                </table>
+
+                <h3>Registration</h3>
+                Name: <input type='text'><br><br>
+                Email: <input type='email'><br><br>
+                Password: <input type='password'><br><br>
+            </body>
+            </html>
+        ">
+    </frameset>
+
+    <!-- Footer Frame -->
+    <frame srcdoc="
+        <html>
+        <body bgcolor='lightgray'>
+            <p align='center'>© 2026 Online Book Store</p>
+        </body>
+        </html>
+    ">
+
+</frameset>
+
+</html>
